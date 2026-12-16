@@ -1,27 +1,52 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/isometric-overview-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/isometric-overview-light.svg" />
+    <img alt="Illustrative LiDAR inspection drawing of a tracked 3D annotation inside a point cloud" src="assets/isometric-overview-dark.svg" width="100%" />
+  </picture>
+</p>
+
 # Nguyễn Văn Hùng
 
-![Nguyễn Văn Hùng — computer vision and 3D data tools](./assets/profile-banner.svg)
+**Computer vision and 3D annotation tools**
 
-I build practical tools for **computer vision and 3D annotation data**. My current focus is making 3D labels easier to convert, inspect, and validate across formats.
+I build practical tools for moving 3D labels between datasets and annotation platforms, then checking that the result still makes sense.
 
 ## Featured project
 
 ### [3D Label Bridge](https://github.com/hunghocweb/3d-label-bridge)
 
-A browser-based tool for moving 3D bounding-box annotations between autonomous-driving datasets and labeling platforms.
+A browser-based workflow for converting 3D bounding-box annotations across **nuScenes**, **KITTI Tracking**, **CVAT 3D / Datumaro**, and **3D-BAT / OpenLABEL**.
 
-- Connects **nuScenes**, **KITTI Tracking**, **CVAT 3D / Datumaro**, and **3D-BAT / OpenLABEL**.
-- Normalizes differences through a canonical representation for coordinates, dimensions, rotations, and object IDs.
-- Adds round-trip checks and a browser extension for working with labeling tools.
+It uses a canonical representation for coordinates, dimensions, rotations, and object IDs, with round-trip checks to catch conversion errors.
 
-[Open the live demo](https://3d-label-bridge-app.pages.dev/) · [Read the project README](https://github.com/hunghocweb/3d-label-bridge#readme)
+[Open the live demo](https://3d-label-bridge-app.pages.dev/), [Read the project overview](https://github.com/hunghocweb/3d-label-bridge#readme)
 
-## Project focus
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tracks-strip-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/tracks-strip-light.svg" />
+    <img alt="3D annotation conversion from source formats through a canonical model to validation" src="assets/tracks-strip-dark.svg" width="100%" />
+  </picture>
+</p>
 
-- Computer vision data workflows
-- 3D annotation formats and coordinate systems
-- TypeScript, React, and Three.js in the featured project
+## Selected projects
 
----
+### 3D annotation
 
-More work: [github.com/hunghocweb](https://github.com/hunghocweb)
+- [3D Label Bridge](https://github.com/hunghocweb/3d-label-bridge) — Format conversion and round-trip checks.
+- [CVAT LiDAR Toolkit](https://github.com/hunghocweb/cvat-lidar-toolkit) — Browser tools for 3D cuboids, LiDAR grids, and camera projection.
+
+### Web projects
+
+- [My Portfolio](https://github.com/hunghocweb/My_portfolio) — Personal portfolio site.
+- [Django E-commerce](https://github.com/hunghocweb/web-banhang-django) — Electronics storefront.
+### Computer vision labs
+
+[AI / ML / DL Data Overview](https://github.com/hunghocweb/K5-L2-DAY01-NGUYENVANHUNG-2K202603097-Data-Overview-AI-ML-DL), [Image Segmentation](https://github.com/hunghocweb/K5-L2-DAY03-NguyenVanHung-2A202603097-Image-Segmentation), [MOT Tracking](https://github.com/hunghocweb/K5-L2-DAY05-NguyenVanHung-2A202603097-MOTTracking), [3D Sequence Tracking](https://github.com/hunghocweb/K5-L2-DAY26-Nhom26SequenceTracking-SequenceTrackingID), [AI-assisted Prelabeling](https://github.com/hunghocweb/K5-L23-DAY08-2A202603097-NguyenVanHung-AIPrelabel), [Automated Annotation QC](https://github.com/hunghocweb/K5-L23-DAY09-NguyenVanHung-2A202603097-AutoQCPipeline)
+
+**[Browse all 25 public repositories](https://github.com/hunghocweb?tab=repositories)**
+
+
+
+
