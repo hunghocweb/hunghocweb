@@ -6,11 +6,9 @@
   </picture>
 </p>
 
-# Nguyễn Văn Hùng
+# Hi, I’m Nguyễn Văn Hùng
 
-**Computer vision and 3D annotation tools**
-
-I build practical tools for moving 3D labels between datasets and annotation platforms, then checking that the result still makes sense.
+I’m a developer focused on computer vision and 3D annotation workflows. I build tools for converting 3D labels across datasets and checking that the results stay consistent.
 
 ## Featured project
 
@@ -41,6 +39,7 @@ It uses a canonical representation for coordinates, dimensions, rotations, and o
 
 - [My Portfolio](https://github.com/hunghocweb/My_portfolio) — Personal portfolio site.
 - [Django E-commerce](https://github.com/hunghocweb/web-banhang-django) — Electronics storefront.
+
 ### Computer vision labs
 
 [AI / ML / DL Data Overview](https://github.com/hunghocweb/K5-L2-DAY01-NGUYENVANHUNG-2K202603097-Data-Overview-AI-ML-DL), [Image Segmentation](https://github.com/hunghocweb/K5-L2-DAY03-NguyenVanHung-2A202603097-Image-Segmentation), [MOT Tracking](https://github.com/hunghocweb/K5-L2-DAY05-NguyenVanHung-2A202603097-MOTTracking), [3D Sequence Tracking](https://github.com/hunghocweb/K5-L2-DAY26-Nhom26SequenceTracking-SequenceTrackingID), [AI-assisted Prelabeling](https://github.com/hunghocweb/K5-L23-DAY08-2A202603097-NguyenVanHung-AIPrelabel), [Automated Annotation QC](https://github.com/hunghocweb/K5-L23-DAY09-NguyenVanHung-2A202603097-AutoQCPipeline)
