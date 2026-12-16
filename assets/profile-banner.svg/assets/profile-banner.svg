@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Nguyễn Văn Hùng — Computer vision and 3D data tools</title>
+  <desc id="desc">A dark, restrained profile banner with a featured 3D annotation project and a wireframe cuboid.</desc>
+  <rect width="1200" height="390" fill="#111519"/>
+  <path d="M0 66H1200M0 324H1200" stroke="#2c363d" stroke-width="1"/>
+  <g fill="#91a0a7" font-family="Arial, Helvetica, sans-serif">
+    <text x="68" y="43" font-size="14">hung hocweb  /  computer vision</text>
+  </g>
+  <text x="68" y="142" fill="#f2f4f3" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700">Nguyễn Văn Hùng</text>
+  <text x="72" y="185" fill="#c1cbd0" font-family="Arial, Helvetica, sans-serif" font-size="22">Computer vision · 3D data tools</text>
+  <text x="72" y="225" fill="#a6b2b8" font-family="Arial, Helvetica, sans-serif" font-size="16">I build tools to move and verify 3D annotation data.</text>
+  <path d="M72 266H650" stroke="#4b5a63" stroke-width="1"/>
+  <circle cx="77" cy="296" r="4" fill="#71ddd3"/>
+  <text x="92" y="301" fill="#d4dcdf" font-family="Arial, Helvetica, sans-serif" font-size="15">3D Label Bridge</text>
+  <text x="226" y="301" fill="#93a2aa" font-family="Arial, Helvetica, sans-serif" font-size="14">nuScenes  ·  KITTI  ·  CVAT  ·  OpenLABEL</text>
+  <rect x="718" y="92" width="412" height="210" rx="3" fill="#171e23" stroke="#354149"/>
+  <path d="M718 130H1130" stroke="#354149"/>
+  <circle cx="742" cy="111" r="4" fill="#87969d"/>
+  <circle cx="757" cy="111" r="4" fill="#87969d" opacity=".65"/>
+  <circle cx="772" cy="111" r="4" fill="#87969d" opacity=".35"/>
+  <text x="795" y="116" fill="#bac5ca" font-family="Arial, Helvetica, sans-serif" font-size="13">Annotation geometry</text>
+  <g fill="none" stroke="#6bd9d0" stroke-width="2">
+    <path d="M806 181l78-28 91 35-79 30z"/>
+    <path d="M806 181v70l90 34v-67M975 188v69l-79 28M884 153v65"/>
+  </g>
+  <g stroke="#74868e" stroke-width="1" stroke-dasharray="4 5" opacity=".85">
+    <path d="M806 251l78-29 91 35"/>
+    <path d="M884 222v63"/>
+    <path d="M806 181l-24 18M975 188l25-18"/>
+  </g>
+  <g fill="#e7ad73">
+    <circle cx="806" cy="181" r="4"/><circle cx="884" cy="153" r="4"/>
+    <circle cx="975" cy="188" r="4"/><circle cx="896" cy="218" r="4"/>
+    <circle cx="806" cy="251" r="4"/><circle cx="896" cy="285" r="4"/>
+  </g>
+  <g fill="#6bd9d0" opacity=".9">
+    <circle cx="1014" cy="151" r="2.5"/><circle cx="1041" cy="174" r="2"/>
+    <circle cx="1071" cy="153" r="3"/><circle cx="1098" cy="181" r="2"/>
+    <circle cx="1028" cy="232" r="2"/><circle cx="1060" cy="250" r="2.5"/>
+    <circle cx="1092" cy="225" r="2"/>
+  </g>
+</svg>
