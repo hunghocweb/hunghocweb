@@ -1,51 +1,55 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/isometric-overview-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/isometric-overview-light.svg" />
-    <img alt="Illustrative LiDAR inspection drawing of a tracked 3D annotation inside a point cloud" src="assets/isometric-overview-dark.svg" width="100%" />
-  </picture>
+  <img src="banner.svg" width="100%" alt="Nguyễn Văn Hùng, developer. Tranh thủy mặc núi và mây" />
 </p>
-
-# Hi, I’m Nguyễn Văn Hùng
-
-I’m a developer focused on computer vision and 3D annotation workflows. I build tools for converting 3D labels across datasets and checking that the results stay consistent.
-
-## Featured project
-
-### [3D Label Bridge](https://github.com/hunghocweb/3d-label-bridge)
-
-A browser-based workflow for converting 3D bounding-box annotations across **nuScenes**, **KITTI Tracking**, **CVAT 3D / Datumaro**, and **3D-BAT / OpenLABEL**.
-
-It uses a canonical representation for coordinates, dimensions, rotations, and object IDs, with round-trip checks to catch conversion errors.
-
-[Open the live demo](https://3d-label-bridge-app.pages.dev/), [Read the project overview](https://github.com/hunghocweb/3d-label-bridge#readme)
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tracks-strip-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/tracks-strip-light.svg" />
-    <img alt="3D annotation conversion from source formats through a canonical model to validation" src="assets/tracks-strip-dark.svg" width="100%" />
-  </picture>
+<a href="https://3d-label-bridge-app.pages.dev/"><img alt="3D Label Bridge" src="https://img.shields.io/badge/3D%20Label%20Bridge-5f736c?style=flat-square" /></a>
+<a href="https://beedemy.com"><img alt="Beedemy" src="https://img.shields.io/badge/Beedemy-5f736c?style=flat-square" /></a>
+<a href="https://web-banhang-django.onrender.com"><img alt="Web bán hàng" src="https://img.shields.io/badge/Web%20b%C3%A1n%20h%C3%A0ng-5f736c?style=flat-square" /></a>
+<a href="mailto:hunghocweb2709@gmail.com"><img alt="Gửi mail" src="https://img.shields.io/badge/G%E1%BB%ADi%20mail-a8574c?style=flat-square" /></a>
 </p>
 
-## Selected projects
+Chào bạn 👋 Mình là Hùng, học Sư phạm Tin ở Huế ra nhưng mê code hơn đứng lớp.
 
-### 3D annotation
+- Đang làm web với Django, React
+- Đang học thêm thị giác máy tính ở AI20K
+- Cần trao đổi gì cứ gửi mail cho mình nhé
 
-- [3D Label Bridge](https://github.com/hunghocweb/3d-label-bridge) — Format conversion and round-trip checks.
-- [CVAT LiDAR Toolkit](https://github.com/hunghocweb/cvat-lidar-toolkit) — Browser tools for 3D cuboids, LiDAR grids, and camera projection.
+<img src="brush.svg" width="100%" alt="" />
 
-### Web projects
+## Mấy thứ mình đã làm
 
-- [My Portfolio](https://github.com/hunghocweb/My_portfolio) — Personal portfolio site.
-- [Django E-commerce](https://github.com/hunghocweb/web-banhang-django) — Electronics storefront.
+<p align="center">
+<a href="https://github.com/hunghocweb/3d-label-bridge"><img src="card0.svg" width="410" alt="3D Label Bridge. Mỗi tool lưu nhãn 3D một kiểu, nên tụi mình làm cái này để chuyển qua lại mà hộp không bị lệch. Mình làm trưởng nhóm." /></a>
+<a href="https://github.com/hunghocweb/cvat-lidar-toolkit"><img src="card1.svg" width="410" alt="CVAT LiDAR Toolkit. Extension cho CVAT: kéo cạnh để chỉnh hộp, căn đáy sát đất, soi lại trên ảnh camera. Đỡ mỏi tay hơn nhiều." /></a>
+<a href="https://beedemy.com"><img src="card2.svg" width="410" alt="Beedemy. Web ôn thi Toán cho học sinh cấp 3. Làm đề, thi thử, xem mình còn yếu chỗ nào." /></a>
+<a href="https://github.com/hunghocweb/web-banhang-django"><img src="card3.svg" width="410" alt="Web bán hàng tích hợp AI. Đồ án tốt nghiệp của mình. Web bán đồ điện tử, có gợi ý sản phẩm và chatbot." /></a>
+</p>
 
-### Computer vision labs
+<img src="brush.svg" width="100%" alt="" />
 
-[AI / ML / DL Data Overview](https://github.com/hunghocweb/K5-L2-DAY01-NGUYENVANHUNG-2K202603097-Data-Overview-AI-ML-DL), [Image Segmentation](https://github.com/hunghocweb/K5-L2-DAY03-NguyenVanHung-2A202603097-Image-Segmentation), [MOT Tracking](https://github.com/hunghocweb/K5-L2-DAY05-NguyenVanHung-2A202603097-MOTTracking), [3D Sequence Tracking](https://github.com/hunghocweb/K5-L2-DAY26-Nhom26SequenceTracking-SequenceTrackingID), [AI-assisted Prelabeling](https://github.com/hunghocweb/K5-L23-DAY08-2A202603097-NguyenVanHung-AIPrelabel), [Automated Annotation QC](https://github.com/hunghocweb/K5-L23-DAY09-NguyenVanHung-2A202603097-AutoQCPipeline)
+## Hay dùng
 
-**[Browse all 25 public repositories](https://github.com/hunghocweb?tab=repositories)**
+<p>
+<img alt="Python" src="https://img.shields.io/badge/Python-2f3e3b?style=flat-square&logo=python&logoColor=white" />
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2f3e3b?style=flat-square&logo=typescript&logoColor=white" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-2f3e3b?style=flat-square&logo=javascript&logoColor=white" />
+<img alt="Django" src="https://img.shields.io/badge/Django-2f3e3b?style=flat-square&logo=django&logoColor=white" />
+<img alt="React" src="https://img.shields.io/badge/React-2f3e3b?style=flat-square&logo=react&logoColor=white" />
+<img alt="Three.js" src="https://img.shields.io/badge/Three.js-2f3e3b?style=flat-square&logo=threedotjs&logoColor=white" />
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2f3e3b?style=flat-square&logo=postgresql&logoColor=white" />
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2f3e3b?style=flat-square&logo=docker&logoColor=white" />
+<img alt="Git" src="https://img.shields.io/badge/Git-2f3e3b?style=flat-square&logo=git&logoColor=white" />
+</p>
 
+## Bài lab ở AI20K
 
-
-
+<p align="center">
+<a href="https://github.com/hunghocweb/K5-L2-DAY01-NGUYENVANHUNG-2K202603097-Data-Overview-AI-ML-DL"><img alt="Data Overview" src="https://img.shields.io/badge/Data%20Overview-5f736c?style=flat-square" /></a>
+<a href="https://github.com/hunghocweb/K5-L2-DAY03-NguyenVanHung-2A202603097-Image-Segmentation"><img alt="Segmentation" src="https://img.shields.io/badge/Segmentation-5f736c?style=flat-square" /></a>
+<a href="https://github.com/hunghocweb/K5-L2-DAY05-NguyenVanHung-2A202603097-MOTTracking"><img alt="MOT Tracking" src="https://img.shields.io/badge/MOT%20Tracking-5f736c?style=flat-square" /></a>
+<a href="https://github.com/hunghocweb/K5-L2-DAY26-Nhom26SequenceTracking-SequenceTrackingID"><img alt="3D Tracking" src="https://img.shields.io/badge/3D%20Tracking-5f736c?style=flat-square" /></a>
+<a href="https://github.com/hunghocweb/K5-L23-DAY08-2A202603097-NguyenVanHung-AIPrelabel"><img alt="AI Prelabel" src="https://img.shields.io/badge/AI%20Prelabel-5f736c?style=flat-square" /></a>
+<a href="https://github.com/hunghocweb/K5-L23-DAY09-NguyenVanHung-2A202603097-AutoQCPipeline"><img alt="Auto QC" src="https://img.shields.io/badge/Auto%20QC-5f736c?style=flat-square" /></a>
+<a href="https://github.com/hunghocweb?tab=repositories"><img alt="Xem thêm" src="https://img.shields.io/badge/Xem%20th%C3%AAm-a8574c?style=flat-square" /></a>
+</p>
